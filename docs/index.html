@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MCS-Bench evaluates visual evidence grounding, cross-page memory, and delayed product selection across ten Chinese mobile shopping applications.">
+  <title>MCS-Bench | Evidence Grounding and Cross-Page Memory for Chinese Mobile Shopping GUI Agents</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="page masthead" id="top">
+  <h1>MCS-Bench<span>Evidence Grounding and Cross-Page Memory for Chinese Mobile Shopping GUI Agents</span></h1>
+  <p class="authors">Li Tang, Minjie Hong, Ruofan Hu, Sashuai Zhou, and Zhou Zhao</p>
+  <p class="affiliation">Zhejiang University</p>
+  <p class="paper-links">
+    <a href="https://github.com/Collab-Gen/MCSBench">Code (GitHub)</a>
+    <a href="assets/core81-results.csv" download>Leaderboard (CSV)</a>
+    <a href="assets/examples.json" download>Interactive cases (JSON)</a>
+  </p>
+  <nav class="section-links" aria-label="On this page">
+    <a href="#featured-case">Featured case</a>
+    <a href="#findings">Key findings</a>
+    <a href="#evaluation">Benchmark &amp; evaluation</a>
+    <a href="#examples">Examples</a>
+    <a href="#dataset-statistics">Statistics</a>
+    <a href="#comparison">Model comparison</a>
+    <a href="#results">Main results</a>
+    <a href="#memory-selection">Memory &amp; product selection</a>
+    <a href="#failures">Failure analysis</a>
+  </nav>
+</header>
+<main class="page" id="main">
+  <section id="featured-case" aria-labelledby="featured-heading">
+    <h2 id="featured-heading">Which kitchen paper should the agent select?</h2>
+    <p>A shopper wants unscented kitchen paper across multiple apps. Forty-six steps after inspecting the Manhua detail page, the JD cart presents two brands without repeating fragrance specifications on screen.</p>
+    <div id="featured-steps"></div>
+    <p class="paper-links"><a href="#comparison">Explore the cross-page trajectory and attribute reassignment</a></p>
+  </section>
+
+  <section id="findings" aria-labelledby="findings-heading">
+    <h2 id="findings-heading">Key findings</h2>
+    <div class="findings-grid">
+      <article class="finding-card">
+        <p class="finding-stat">20.2%</p>
+        <h3>Navigation and perception diverge</h3>
+        <p>Across 3,128 evidence-bearing screens and 14 joint-output models, simultaneous action and evidence grounding peaks at 20.2% (Qwen3.8-27B), while top navigator GUI-Owl-1.5-32B-Instruct reaches 48.9% SAA with 11.6% fact capture.</p>
+      </article>
+      <article class="finding-card">
+        <p class="finding-stat">13 / 14</p>
+        <h3>Early acquisition limits coverage</h3>
+        <p>Thirteen of fourteen models capture fewer than half of the 2,365 task-local facts near first appearance, whereas conditional recurrence stays high (72.0%–96.6%) once a detail enters memory.</p>
+      </article>
+      <article class="finding-card">
+        <p class="finding-stat">12.0% &rarr; 16.4%</p>
+        <h3>Selective memory resolves distraction</h3>
+        <p>Across 389 stratified decisions and 6 models (8B–32B), unfiltered scratchpads distract routine UI clicks (&minus;3.5 pp), whereas selective Top-3 retrieval boosts comparative choices (+4.5 pp) and lifts overall accuracy.</p>
+      </article>
+      <article class="finding-card">
+        <p class="finding-stat">72.2% vs. 33.3%</p>
+        <h3>Choice-to-control execution gap</h3>
+        <p>On 15 cross-page two-product choices, verified source facts raise order-invariant product choice from 18.9% to 72.2% (the alternative is selected in 74.4% of cases after attribute swaps), yet accepted UI control clicks reach only 33.3%.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="overview" id="evaluation" aria-labelledby="overview-heading">
+    <h2 id="overview-heading">Benchmark &amp; evaluation</h2>
+    <p>Every model observes the same real-phone shopping trajectory across ten Chinese e-commerce apps. At each step, the agent receives the shopping goal, current screenshot, recent action history, and its own accumulated memory, predicting the next UI action, localized visual evidence (box or point), and a memory update.</p>
+    <dl class="counts" aria-label="Benchmark size">
+      <div><dt>Shopping apps</dt><dd>10</dd></div>
+      <div><dt>Shopping tasks</dt><dd>81</dd></div>
+      <div><dt>Recorded steps</dt><dd>8,661</dd></div>
+      <div><dt>Annotated occurrences</dt><dd>4,757</dd></div>
+      <div><dt>Task-local facts</dt><dd>2,365</dd></div>
+    </dl>
+    <details class="details" open>
+      <summary>Evaluation overview (Paper Fig. 1)</summary>
+      <figure class="paper-figure">
+        <a href="assets/fig1-evaluation-overview.webp" target="_blank" rel="noopener">
+          <img src="assets/fig1-evaluation-overview.webp" width="2000" height="789" loading="lazy" alt="Overview of MCS-Bench along a multi-page mobile shopping trajectory. At each step, an agent predicts the next UI action, localizes task-relevant visual evidence, and updates its self-maintained memory.">
+        </a>
+        <figcaption>Shared visual trajectories pair acceptable UI actions with localized product facts while feeding back each agent’s self-maintained memory.</figcaption>
+      </figure>
+    </details>
+    <details class="details" open>
+      <summary>Data collection and multi-stage verification pipeline (Paper Fig. 3)</summary>
+      <figure class="paper-figure">
+        <a href="assets/fig3-collection-pipeline.webp" target="_blank" rel="noopener">
+          <img src="assets/fig3-collection-pipeline.webp" width="2000" height="640" loading="lazy" alt="Construction and multi-stage verification pipeline of MCS-Bench: real-phone collection by 20 annotators, step annotation of actions, stages, milestones, and localized visual evidence, rule checks, expert review, and cross-verification.">
+        </a>
+        <figcaption>Twenty trained shoppers recorded demonstrations across ten apps, followed by automated schema checks, expert review, and boundary cross-verification.</figcaption>
+      </figure>
+    </details>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-heading">
+    <h2 id="examples-heading">Dataset examples</h2>
+    <p>Each excerpt shows the shopper’s goal and key steps from a recorded demonstration, pairing acceptable UI actions with supporting fact regions. Open any image to inspect it at full display resolution.</p>
+    <div id="samples" class="interactive"></div>
+  </section>
+
+  <section id="dataset-statistics" aria-labelledby="statistics-heading">
+    <h2 id="statistics-heading">Dataset statistics</h2>
+    <p>Trajectories span 12 to 246 steps (106.9 steps on average). Visual product evidence appears on 3,128 steps (36.1%), and the 26 hard multi-app workflows account for 63.9% of all annotated fact occurrences.</p>
+    <figure class="paper-figure">
+      <div class="statistics-panels">
+        <a href="assets/s1-task-composition.webp" target="_blank" rel="noopener">
+          <img src="assets/s1-task-composition.webp" width="711" height="630" loading="lazy" alt="Task composition: 15 medium original, 12 medium composed, 28 hard single-app, and 26 hard multi-app tasks.">
+        </a>
+        <a href="assets/s1-trajectory-length.webp" target="_blank" rel="noopener">
+          <img src="assets/s1-trajectory-length.webp" width="711" height="630" loading="lazy" alt="Trajectory length: bins from 0–49 to 200–249 steps contain 15, 32, 8, 13, and 13 tasks, respectively.">
+        </a>
+        <a href="assets/s1-evidence-coverage.webp" target="_blank" rel="noopener">
+          <img src="assets/s1-evidence-coverage.webp" width="710" height="630" loading="lazy" alt="Share of steps with at least one evidence annotation: medium original 15.3%, medium composed 23.6%, hard single-app 37.4%, and hard multi-app 41.2%.">
+        </a>
+      </div>
+      <figcaption>Suite distribution, trajectory lengths, and evidence density across MCS-Bench.</figcaption>
+    </figure>
+    <details class="details" open>
+      <summary>Shopping apps and representative task flows (Paper Fig. 4)</summary>
+      <figure class="paper-figure">
+        <a href="assets/fig4-task-suites-and-apps.webp" target="_blank" rel="noopener">
+          <img src="assets/fig4-task-suites-and-apps.webp" width="2000" height="643" loading="lazy" alt="Benchmark composition across ten Chinese shopping apps and four task suites: 28 single-app tasks, 33 two-app tasks, and 20 three-app tasks.">
+        </a>
+        <figcaption>Twenty-eight trajectories use one shopping app, 33 span two apps, and 20 traverse three apps.</figcaption>
+      </figure>
+    </details>
+  </section>
+
+  <section id="comparison" aria-labelledby="comparison-heading">
+    <h2 id="comparison-heading">Two models on the same shopping trajectory</h2>
+    <p>Inspect saved evidence grounding, self-written memory, and cart actions across steps 130, 148, and 176 of the featured kitchen-paper task. Both models observed identical screens while accumulating their own memory notes.</p>
+    <div id="paired" class="interactive"></div>
+  </section>
+
+  <section id="results" aria-labelledby="results-heading">
+    <h2 id="results-heading">Main results across 17 models</h2>
+    <p>We evaluate 14 models under unified joint action, point-and-box evidence grounding, and memory generation across all 81 tasks (8,661 steps), alongside native action interfaces across five GUI agent models.</p>
+    <figure class="paper-figure outcomes">
+      <h3>Per-screen action and evidence outcomes across all 14 joint-output models</h3>
+      <ul class="outcome-key" aria-label="Chart legend">
+        <li class="both">Both matched</li><li class="action-only">Action only</li><li class="evidence-only">Evidence only</li><li class="neither">Neither matched</li>
+      </ul>
+      <a href="assets/action-evidence-outcomes.png" target="_blank" rel="noopener">
+        <picture>
+          <source media="(max-width: 580px)" srcset="assets/action-evidence-outcomes-narrow.png" width="992" height="896">
+          <img src="assets/action-evidence-outcomes.png" width="1680" height="816" loading="lazy" alt="Stacked bar chart across all 14 joint-output models partitioning the 3,128 evidence-bearing steps into Both matched, Action only, Evidence only, and Neither matched.">
+        </picture>
+      </a>
+      <figcaption>Partition of the 3,128 evidence-bearing steps under unified point-and-box spatial matching (Paper Table IV). Qwen3.8-27B leads joint matches (20.2%, 633 steps), Qwen3-VL-8B leads evidence-only steps (61.3%), and GUI-Owl-1.5-32B leads action-only steps (44.9%). <a href="assets/same-screen-results.csv" download>All 14 models (CSV)</a></figcaption>
+    </figure>
+    <div id="leaderboard" class="interactive"></div>
+    <div id="native-leaderboard"></div>
+    <p class="paper-links"><a href="assets/core81-results.csv" download>Joint results (CSV)</a></p>
+    <details class="details" open>
+      <summary>Metric definitions</summary>
+      <dl class="definitions">
+        <dt>SAA</dt><dd>Step-level Action Accuracy across all 8,661 steps.</dd>
+        <dt>TAA</dt><dd>Task-macro Action Accuracy giving each of the 81 tasks equal weight.</dd>
+        <dt>LEF</dt><dd>Localized Evidence F1 over one-to-one matches between predicted point-or-box evidence and annotated fact regions.</dd>
+        <dt>MAR</dt><dd>Memory Acquisition Recall: share of 2,365 task-local facts captured within two steps of first appearance.</dd>
+        <dt>CRR</dt><dd>Conditional Recurrence Rate: share of a model’s acquired facts expressed again at a strictly later step.</dd>
+        <dt>Rec./all</dt><dd>Overall cross-page fact coverage: share of all 2,365 task-local facts both acquired and expressed again later.</dd>
+      </dl>
+    </details>
+    <noscript><p>The <a href="assets/examples.json">example records</a> and <a href="assets/core81-results.csv">result table</a> are available directly.</p></noscript>
+  </section>
+
+  <section id="memory-selection" aria-labelledby="memory-selection-heading">
+    <h2 id="memory-selection-heading">Memory selectivity &amp; cross-page product selection</h2>
+    <p>Decomposing the 389 downstream decision steps into comparative product choices (<em>n</em> = 71), routine UI operations (<em>n</em> = 254), and terminal steps (<em>n</em> = 64) across six models (8B–32B) explains why unfiltered notes distract routine UI clicks while selective Top-3 memory improves both comparative and overall accuracy. Evaluating 15 verified cross-page two-product choices further separates product-level attribute binding from UI widget execution.</p>
+    <div id="memory-tables"></div>
+    <p class="paper-links">
+      <a href="assets/stratified-memory-table5.csv" download>Stratified 389-step results (CSV)</a>
+      <a href="assets/cross-page-choices-table7.csv" download>15-choice binding &amp; swap results (CSV)</a>
+    </p>
+  </section>
+
+  <section id="failures" aria-labelledby="failures-heading">
+    <h2 id="failures-heading">Failure analysis</h2>
+    <figure class="paper-figure">
+      <a href="assets/fig5-failure-taxonomy.webp" target="_blank" rel="noopener">
+        <img src="assets/fig5-failure-taxonomy.webp" width="4296" height="2095" loading="lazy" alt="Three cross-page failure modes in MCS-Bench: (a) Long-horizon memory loss over 186 steps, (b) Cross-product attribute misbinding between Manhua and Hearttex kitchen paper, and (c) Choice-to-control grounding gap hitting a product card body rather than its checkbox.">
+      </a>
+      <figcaption>Three cascading cross-page failure stages between inspecting a detail page and checking out: (a) long-horizon memory eviction, (b) cross-product attribute misbinding, and (c) choice-to-control grounding gaps in dense carts.</figcaption>
+    </figure>
+    <div id="memory-case"></div>
+    <h3 class="subsection-rule">Single-screen failure analysis</h3>
+    <p>Inspect reference annotations, saved point-and-box model predictions, and per-step scoring on representative detail and variant screens.</p>
+    <div id="screen-failures" class="interactive"></div>
+  </section>
+</main>
+<footer class="page footer">
+  <p>
+    MCS-Bench ·
+    <a href="https://github.com/Collab-Gen/MCSBench">Code (GitHub)</a> ·
+    <a href="assets/core81-results.csv" download>Leaderboard (CSV)</a> ·
+    <a href="assets/examples.json" download>Interactive cases (JSON)</a>
+  </p>
+</footer>
+</body>
+</html>

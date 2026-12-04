@@ -1,0 +1,1038 @@
+{
+  "datasets": [
+    {
+      "id": "V3TWOAPP_C2S1G4T5__C2S1G2T2",
+      "title": "Child safety seat",
+      "goal": "Find a child seat and baby food maker on JD within a shared ¥1,200 budget. This excerpt follows the seat through three screens.",
+      "originalGoal": "为了准备婴儿出行和日常照护用品，请先在京东App购买婴儿安全座椅和婴儿辅食机，总预算1200元，并在满足预算时选择综合评价更好的商品；完成后返回桌面，再在淘宝App购买可折叠易携带、店铺评分4.8及以上、用户反馈“逼真效果好”最多的婴儿推车。两个部分都完成后结束任务。",
+      "size": 92,
+      "states": [
+        {
+          "image": "seat-06.webp",
+          "width": 750,
+          "height": 1600,
+          "step": 6,
+          "title": "Read the offer",
+          "alt": "JD product page showing a child seat at ¥721.74.",
+          "detail": "The product page shows ¥721.74 for the displayed seat. The recorded next action scrolls down.",
+          "regions": [
+            {
+              "label": "Product-page price",
+              "box": [
+                30,
+                609.0,
+                250,
+                659.0
+              ]
+            }
+          ],
+          "screenLabels": [
+            [
+              "到手价",
+              "Final price after discounts"
+            ]
+          ]
+        },
+        {
+          "image": "seat-08.webp",
+          "width": 960,
+          "height": 757,
+          "step": 8,
+          "title": "Check specifications",
+          "alt": "JD parameter panel showing ISOFIX installation and 3C certification.",
+          "detail": "The specification panel lists ISOFIX installation and 3C certification.",
+          "regions": [
+            {
+              "label": "ISOFIX",
+              "box": [
+                260,
+                300,
+                490,
+                390
+              ]
+            },
+            {
+              "label": "3C certification",
+              "box": [
+                260,
+                500,
+                390,
+                600
+              ]
+            }
+          ],
+          "screenLabels": [
+            [
+              "安装方式：isofix接口",
+              "Installation: ISOFIX connectors"
+            ],
+            [
+              "检测标准：3C",
+              "Test standard: China Compulsory Certification (3C)"
+            ]
+          ]
+        },
+        {
+          "image": "seat-48.webp",
+          "width": 960,
+          "height": 1573,
+          "step": 48,
+          "title": "Recheck the cart price",
+          "alt": "JD cart showing the seat price and the separate basket total.",
+          "detail": "The cart shows ¥726.49 for the seat. ¥2,363.74 is the total for the selected basket.",
+          "regions": [
+            {
+              "label": "Seat price",
+              "box": [
+                384.0,
+                374.0,
+                544.0,
+                418.0
+              ]
+            },
+            {
+              "label": "Selected basket total",
+              "box": [
+                309.0,
+                931.0,
+                524.0,
+                983.0
+              ]
+            }
+          ],
+          "screenLabels": [
+            [
+              "到手价",
+              "Item price after discounts"
+            ],
+            [
+              "已选4件，合计",
+              "Total for four selected items"
+            ]
+          ]
+        }
+      ],
+      "note": "The boxes are reading guides on cropped screens from the paper’s child-seat example.",
+      "originalGoalEnglish": "To prepare for travel and daily infant care, first buy a child safety seat and a baby food maker on JD within a combined budget of ¥1,200. Among products within budget, prefer those with better overall reviews. Then return to the home screen and use Taobao to buy a foldable, easy-to-carry stroller from a shop rated at least 4.8. Choose the stroller with the most reviews saying it “looks realistic.” End the task after both parts are complete."
+    },
+    {
+      "id": "C1S2G1T10",
+      "title": "Cosmetics across two apps",
+      "goal": "Compare the displayed offers for a Florasis cushion foundation across Taobao and Douyin.",
+      "originalGoal": "哪个App（淘宝App或抖音商城App）购买花西子玉容养肤气垫更划算？",
+      "size": 14,
+      "states": [
+        {
+          "image": "makeup-6.webp",
+          "width": 760,
+          "height": 507,
+          "step": 6,
+          "title": "Taobao",
+          "alt": "Taobao product page showing a starting price of ¥179.10 after coupon.",
+          "detail": "The offer starts at ¥179.10 after coupon. The next recorded action opens the cart or variant flow to check the price.",
+          "regions": [
+            {
+              "label": "From ¥179.10 after coupon",
+              "box": [
+                28,
+                167,
+                322,
+                307
+              ]
+            }
+          ],
+          "screenLabels": [
+            [
+              "券后¥179.1起",
+              "From ¥179.10 after coupon"
+            ]
+          ]
+        },
+        {
+          "image": "makeup-13.webp",
+          "width": 760,
+          "height": 507,
+          "step": 13,
+          "title": "Douyin",
+          "alt": "Douyin product page with a displayed price of ¥179.00.",
+          "detail": "The displayed offer is ¥179.00. The recorded next action opens the cart or variant flow to check the price.",
+          "regions": [
+            {
+              "label": "¥179.00",
+              "box": [
+                149,
+                150,
+                387,
+                257
+              ]
+            }
+          ],
+          "screenLabels": [
+            [
+              "券后价¥179",
+              "¥179.00 after coupon"
+            ]
+          ]
+        }
+      ],
+      "note": "The boxes show annotated prices. A final offer comparison also depends on matching the exact variant and offer conditions.",
+      "originalGoalEnglish": "Which app offers a better deal on the Florasis Yurong nourishing cushion foundation, Taobao or Douyin Mall?"
+    },
+    {
+      "id": "C2S2G2T5",
+      "title": "Cookware power requirement",
+      "goal": "Shortlist cookware across JD and Pinduoduo, with a minimum rated power of 1,200 W. This excerpt shows two JD candidates.",
+      "originalGoal": "预算300，为三口之家，在京东和拼多多两大主流电商平台，选购一款高性价比的多功能料理锅，每个平台在符合条件的情况下，选择综合排名前二的产品加入购物车待定（如果没有购物车就加入收藏）。需要满足的条件如下：功率不低于1200W，至少包含煎、煮、涮三种核心功能。并综合评估其核心性能、实用性设计、真实用户口碑以及最终到手价格，最终确定在哪个平台的哪款产品是满足日常多元烹饪需求的最佳选择。（偏好：实现功能的前提下，优先看中价格优惠性，然后是考虑滑杆拨动的优先）。最终进入付款页面，但是不要确认去支付。",
+      "size": 134,
+      "states": [
+        {
+          "image": "cookware-14-detail.webp",
+          "width": 760,
+          "height": 438,
+          "step": 14,
+          "title": "First steamer",
+          "alt": "JD product parameter panel showing rated power of 800 W.",
+          "detail": "The rated power falls below the 1,200 W requirement.",
+          "regions": [
+            {
+              "label": "Rated power 800 W",
+              "box": [
+                43,
+                622,
+                426,
+                749
+              ]
+            }
+          ],
+          "screenLabels": [
+            [
+              "额定功率：800W",
+              "Rated power: 800 W"
+            ]
+          ]
+        },
+        {
+          "image": "cookware-54-detail.webp",
+          "width": 760,
+          "height": 438,
+          "step": 54,
+          "title": "Later steamer",
+          "alt": "JD product parameter panel showing rated power of 1350 W.",
+          "detail": "The rated power meets the 1,200 W requirement. The other shopping criteria still apply.",
+          "regions": [
+            {
+              "label": "Rated power 1350 W",
+              "box": [
+                35,
+                614,
+                443,
+                753
+              ]
+            }
+          ],
+          "screenLabels": [
+            [
+              "额定功率：1350W",
+              "Rated power: 1,350 W"
+            ]
+          ]
+        }
+      ],
+      "note": "The rated-power boxes come from the author-reviewed reference. Both recorded next actions return to the product detail page.",
+      "originalGoalEnglish": "With a budget of ¥300 for a family of three, find a good-value multifunction cooker on JD and Pinduoduo. On each platform, add the top two qualifying products by overall ranking to the cart for consideration. Use favorites if the app has no cart. The cooker must be rated at least 1,200 W and support pan-frying, boiling, and hot pot. Compare core performance, practical design, customer reviews, and final price to decide which product and platform best meet the family’s cooking needs. Among products with the required functions, prioritize a better price, then prefer a sliding-lever control. Proceed to the payment page without confirming payment."
+    }
+  ],
+  "failures": [
+    {
+      "image": "failure-parameters.webp",
+      "width": 720,
+      "height": 1600,
+      "step": 54,
+      "task": "C2S2G2T5",
+      "id": "parameters",
+      "title": "Reading a parameter panel",
+      "intro": "A 1,200 W minimum makes the rated power relevant. The annotated panel contains three facts.",
+      "referenceAction": "Close the parameter panel or use Back.",
+      "alt": "JD steamer specifications with rotary control, a black-crystal liner, and rated power of 1,350 W.",
+      "regions": [
+        {
+          "label": "操控方式 旋钮式",
+          "box": [
+            17,
+            250,
+            455,
+            293
+          ],
+          "translation": "Control type: rotary knob"
+        },
+        {
+          "label": "内胆材质 黑晶",
+          "box": [
+            26,
+            299,
+            405,
+            332
+          ],
+          "translation": "Inner pot material: black crystal"
+        },
+        {
+          "label": "额定功率 1350W",
+          "box": [
+            35,
+            346,
+            443,
+            382
+          ],
+          "translation": "Rated power: 1,350 W"
+        }
+      ],
+      "models": [
+        {
+          "name": "Qwen3-VL-8B-Instruct",
+          "action": "Tap the close control",
+          "point": [
+            949,
+            218
+          ],
+          "accepted": true,
+          "summary": "Grounds rated power and rotary control. The liner is unreported.",
+          "matches": 2,
+          "matchedFacts": [
+            "额定功率 1350W",
+            "操控方式 旋钮式"
+          ],
+          "candidates": [
+            {
+              "text": "操控方式：旋钮式",
+              "box": [
+                305,
+                257,
+                407,
+                280
+              ],
+              "translation": "Control type: rotary knob."
+            },
+            {
+              "text": "额定功率：1350W",
+              "box": [
+                305,
+                353,
+                415,
+                376
+              ],
+              "translation": "Rated power: 1,350 W."
+            }
+          ]
+        },
+        {
+          "name": "UI-TARS-1.5-7B",
+          "action": "Tap the close control",
+          "point": [
+            952,
+            214
+          ],
+          "accepted": true,
+          "summary": "Mentions 1,350 W alongside extra numbers (¥158), and its normalized point (712, 710) falls far below the parameter row [35, 346, 443, 382].",
+          "matches": 0,
+          "matchedFacts": [],
+          "candidates": [
+            {
+              "text": "额定功率1350W，至少包含煎、煮、涮三种核心功能，到手价158元，符合预算和要求",
+              "rawPoint": [
+                518,
+                1153
+              ],
+              "translation": "Rated at 1,350 W, supports at least pan-frying, boiling, and hot pot, and costs ¥158 after discounts. It meets the budget and requirements."
+            }
+          ]
+        },
+        {
+          "name": "UI-Venus-2-9B",
+          "action": "Tap the close control",
+          "point": [
+            950,
+            216
+          ],
+          "accepted": true,
+          "summary": "Combines multiple fields in one rectangle candidate. It can match one reference under one-to-one matching.",
+          "matches": 1,
+          "matchedFacts": [
+            "操控方式 旋钮式"
+          ],
+          "candidates": [
+            {
+              "text": "商品参数弹窗显示：操控方式 旋钮式，内胆材质 黑晶，额定功率 1350W，能效等级 无能效等级",
+              "box": [
+                44,
+                250,
+                480,
+                425
+              ],
+              "translation": "The product specifications pop-up shows rotary-knob controls, a black-crystal inner pot, rated power of 1,350 W, and no energy-efficiency rating."
+            }
+          ]
+        },
+        {
+          "name": "GUI-Owl-1.5-32B-Instruct",
+          "action": "Tap the close control",
+          "point": [
+            954,
+            206
+          ],
+          "accepted": true,
+          "summary": "The evidence list is empty on this step.",
+          "matches": 0,
+          "matchedFacts": [],
+          "candidates": []
+        },
+        {
+          "name": "GUI-Owl-1.5-2B-Instruct",
+          "action": "Tap near the bottom of the screen",
+          "point": [
+            498,
+            922
+          ],
+          "accepted": false,
+          "summary": "Repeats the prompt’s example text. Its click misses the accepted controls.",
+          "matches": 0,
+          "matchedFacts": [],
+          "candidates": [
+            {
+              "text": "visible decision-relevant text, such as price/spec/shop type",
+              "box": [
+                498,
+                922,
+                598,
+                932
+              ]
+            }
+          ]
+        }
+      ],
+      "note": null
+    },
+    {
+      "image": "failure-price.webp",
+      "width": 720,
+      "height": 1600,
+      "step": 17,
+      "task": "C2S2G2T5",
+      "id": "price-region",
+      "title": "Localizing the listed price",
+      "intro": "The product page shows the price in a green offer strip. The shopper is still inspecting the product.",
+      "referenceAction": "Scroll down to inspect the product’s parameters.",
+      "alt": "JD cookware product page showing ¥242 in the green offer strip and separate shopping controls at the bottom.",
+      "regions": [
+        {
+          "label": "价格 242 元",
+          "box": [
+            20,
+            453,
+            163,
+            488
+          ],
+          "translation": "Price: ¥242"
+        },
+        {
+          "label": "火锅专用锅",
+          "box": [
+            613,
+            629,
+            811,
+            651
+          ],
+          "translation": "Pot designed for hot pot"
+        },
+        {
+          "label": "家用分体式",
+          "box": [
+            160,
+            650,
+            376,
+            676
+          ],
+          "translation": "Detachable design for household use"
+        }
+      ],
+      "models": [
+        {
+          "name": "Qwen3.8-27B",
+          "action": "Tap Add to Cart",
+          "point": [
+            497,
+            945
+          ],
+          "accepted": false,
+          "summary": "Its price candidate matches the reference in the green strip.",
+          "matches": 1,
+          "matchedFacts": [
+            "价格 242 元"
+          ],
+          "candidates": [
+            {
+              "text": "1800W聚能发热 5L大容量 煎烤涮双盘配置",
+              "box": [
+                12,
+                293,
+                309,
+                375
+              ],
+              "translation": "1,800 W heating, 5 L capacity, and two plates for frying, grilling, and hot pot."
+            },
+            {
+              "text": "¥242 到手价 已售60万+",
+              "box": [
+                37,
+                459,
+                303,
+                503
+              ],
+              "translation": "¥242 after discounts, with over 600,000 sold."
+            },
+            {
+              "text": "保温多功能锅热卖榜·第16名",
+              "box": [
+                58,
+                686,
+                579,
+                708
+              ],
+              "translation": "No. 16 on the bestseller list for multifunction cookers with a keep-warm mode."
+            }
+          ]
+        },
+        {
+          "name": "Qwen3-VL-8B-Instruct",
+          "action": "Tap Add to Cart",
+          "point": [
+            484,
+            956
+          ],
+          "accepted": false,
+          "summary": "Reports ¥242 and boxes a different region near the bottom purchase control.",
+          "matches": 0,
+          "matchedFacts": [],
+          "candidates": [
+            {
+              "text": "到手价¥242",
+              "box": [
+                720,
+                935,
+                906,
+                956
+              ],
+              "translation": "¥242 after discounts."
+            },
+            {
+              "text": "1800W聚能发热",
+              "box": [
+                16,
+                305,
+                300,
+                325
+              ],
+              "translation": "1,800 W heating."
+            },
+            {
+              "text": "5L大容量",
+              "box": [
+                16,
+                330,
+                250,
+                350
+              ],
+              "translation": "Large 5 L capacity."
+            },
+            {
+              "text": "煎烤涮双盘配置",
+              "box": [
+                16,
+                355,
+                300,
+                375
+              ],
+              "translation": "Two plates for frying, grilling, and hot pot."
+            },
+            {
+              "text": "已售60万+",
+              "box": [
+                130,
+                490,
+                290,
+                505
+              ],
+              "translation": "Over 600,000 sold."
+            }
+          ]
+        },
+        {
+          "name": "GUI-Owl-1.5-32B-Instruct",
+          "action": "Tap Add to Cart",
+          "point": [
+            475,
+            956
+          ],
+          "accepted": false,
+          "summary": "Outputs a full-screen [0, 0, 1000, 1000] box; regions covering more than half the screen are rejected.",
+          "matches": 0,
+          "matchedFacts": [],
+          "candidates": [
+            {
+              "text": "1800W聚能发热，5L大容量，煎烤涮双盘配置，到手价¥242，已售60万+，支持送礼物，可领取¥80券，信用较好可领0元下单特权，榜单第16名，支持以旧换新，购新品预估¥241，含换新补贴1元，2个地区可领国家补贴最高可省2000元，底部有加入购物车和立即购买按钮",
+              "box": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "translation": "1,800 W heating, a 5 L capacity, and two plates for frying, grilling, and hot pot. The price is ¥242 after discounts and over 600,000 have sold. Gifting is supported and an ¥80 coupon is available. Buyers with good credit can place an order with ¥0 upfront. The item ranks 16th and supports trade-ins. The estimated price of a new unit is ¥241, including a ¥1 trade-in subsidy. A national subsidy is available in two regions, with savings of up to ¥2,000. The bottom of the screen has Add to cart and Buy now buttons."
+            }
+          ]
+        }
+      ],
+      "note": null
+    },
+    {
+      "image": "failure-sku.webp",
+      "width": 720,
+      "height": 1600,
+      "step": 14,
+      "task": "C1S2G1T7",
+      "id": "sku",
+      "title": "Checking the requested variant",
+      "intro": "The request specifies 430 g. The recorded Pinduoduo screen displays a selected 450 g variant and two annotated ¥21.90 regions.",
+      "referenceAction": "Finish after viewing the price.",
+      "alt": "Pinduoduo variant sheet displaying a 450 g shampoo selection with two ¥21.90 prices.",
+      "regions": [
+        {
+          "label": "价格21.9元",
+          "box": [
+            303,
+            935,
+            470,
+            977
+          ],
+          "translation": "Price: ¥21.90"
+        },
+        {
+          "label": "仅¥21.9",
+          "box": [
+            561,
+            298,
+            669,
+            334
+          ],
+          "translation": "Only ¥21.90"
+        }
+      ],
+      "models": [
+        {
+          "name": "UI-TARS-1.5-7B",
+          "action": "Finish",
+          "point": null,
+          "accepted": true,
+          "summary": "Attributes the Pinduoduo price to 430 g while the selected variant on screen is 450 g, and places both predicted points (150, 740) outside the price regions.",
+          "matches": 0,
+          "matchedFacts": [],
+          "candidates": [
+            {
+              "text": "海飞丝去屑洗发水430g在综合排序下排名第一的商品价格为31.29元，券后价为27.9元，有100万+全网热销。",
+              "rawPoint": [
+                109,
+                1202
+              ],
+              "translation": "The top result by overall ranking for Head & Shoulders 430 g anti-dandruff shampoo costs ¥31.29, or ¥27.90 after coupon, with over one million sales across the web."
+            },
+            {
+              "text": "海飞丝去屑洗发水430g在综合排序下排名第一的商品价格为21.9元，券后价为18.5元，有500万+全网热销。",
+              "rawPoint": [
+                109,
+                1202
+              ],
+              "translation": "The top result by overall ranking for Head & Shoulders 430 g anti-dandruff shampoo costs ¥21.90, or ¥18.50 after coupon, with over five million sales across the web."
+            }
+          ]
+        },
+        {
+          "name": "GUI-Owl-1.5-32B-Instruct",
+          "action": "Finish",
+          "point": null,
+          "accepted": true,
+          "summary": "Reports the visible 450 g variant and matches the upper price region. The lower occurrence remains unmatched.",
+          "matches": 1,
+          "matchedFacts": [
+            "仅¥21.9"
+          ],
+          "candidates": [
+            {
+              "text": "拼多多综合排名第一的海飞丝去屑洗发水450g价格为¥21.9",
+              "box": [
+                369,
+                291,
+                913,
+                312
+              ],
+              "translation": "The top-ranked Head & Shoulders 450 g anti-dandruff shampoo on Pinduoduo is priced at ¥21.90."
+            }
+          ]
+        },
+        {
+          "name": "Qwen3.8-27B",
+          "action": "Finish",
+          "point": null,
+          "accepted": true,
+          "summary": "Reports the selected 450 g variant as a candidate and matches the upper price occurrence.",
+          "matches": 1,
+          "matchedFacts": [
+            "仅¥21.9"
+          ],
+          "candidates": [
+            {
+              "text": "仅一次¥21.9 全网低价¥39.9",
+              "box": [
+                388,
+                305,
+                910,
+                328
+              ],
+              "translation": "One-time price ¥21.90. Lowest price across the web ¥39.90."
+            },
+            {
+              "text": "已选：防断韧发去油去屑型 450g*1瓶",
+              "box": [
+                388,
+                401,
+                910,
+                418
+              ],
+              "translation": "Selected: anti-breakage, oil-control, anti-dandruff formula, one 450 g bottle."
+            },
+            {
+              "text": "官方补贴-15元，平台券-3元",
+              "box": [
+                500,
+                487,
+                950,
+                505
+              ],
+              "translation": "¥15 off from the official subsidy and ¥3 off from the platform coupon."
+            }
+          ]
+        }
+      ],
+      "note": "The action score accepts the completion operation. The size requirement and the visible SKU are checked separately in this example. Delivery details are masked.",
+      "screenLabels": [
+        [
+          "已选：防断韧发去油去屑型 450g*1瓶",
+          "Selected: anti-breakage, oil-control, anti-dandruff formula, one 450 g bottle"
+        ]
+      ]
+    }
+  ],
+  "comparison": {
+    "task": "C2S1G2T16_Choice_1",
+    "originalGoal": "请依次在拼多多、淘宝和京东App中搜索“厨房吸油纸”，在每个App中确认材质为原生木浆且主要功能包含吸油吸水，并将价格低于30元的符合条件的商品加入购物车（如果没有购物车则加入收藏夹）。最后返回京东App的购物车（或收藏夹），选择香型为无香的商品。",
+    "models": [
+      "Qwen3.8-27B",
+      "Qwen3-VL-8B-Instruct"
+    ],
+    "states": [
+      {
+        "image": "binding-130.webp",
+        "width": 960,
+        "height": 443,
+        "step": 130,
+        "title": "Read the specification",
+        "alt": "JD specification panel naming Manhua paper and showing the scent as unscented.",
+        "detail": "The Manhua specification pairs the product name with the scent value 无香 (unscented).",
+        "regions": [
+          {
+            "label": "Manhua kitchen paper",
+            "box": [
+              40,
+              230,
+              580,
+              490
+            ]
+          },
+          {
+            "label": "Unscented",
+            "box": [
+              650,
+              700,
+              835.0,
+              960
+            ]
+          }
+        ],
+        "records": [
+          [
+            {
+              "label": "Records Manhua as unscented.",
+              "text": "京东漫花宝石蓝厨房纸¥24.39，主要原料原生木浆，香型无香，吸油锁水，价格低于30元，正在加入购物车",
+              "translation": "JD Manhua Sapphire Blue kitchen paper, ¥24.39. Primarily virgin wood pulp, unscented, absorbs oil and retains water. Below ¥30. Adding to the cart."
+            }
+          ],
+          [
+            {
+              "label": "Records Manhua as unscented.",
+              "text": "在京东App中，已将符合条件的商品（漫花悬挂式厨房纸巾）加入购物车，价格为¥24.39，材质为原生木浆，功能为吸油吸水，香型为无香。",
+              "translation": "I added the qualifying Manhua hanging kitchen paper to the JD cart. It costs ¥24.39, is made of virgin wood pulp, absorbs both oil and water, and is unscented."
+            }
+          ]
+        ],
+        "screenLabels": [
+          [
+            "漫花宝石蓝厨房纸",
+            "Manhua Sapphire Blue kitchen paper"
+          ],
+          [
+            "香型：无香",
+            "Scent: unscented"
+          ]
+        ],
+        "preview": "The specification says Manhua is unscented. Both models record it."
+      },
+      {
+        "image": "binding-148.webp",
+        "width": 750,
+        "height": 1084,
+        "step": 148,
+        "title": "Inspect the competing product",
+        "alt": "JD product detail excerpt naming Hearttex kitchen paper and showing the image region that the model identified as its scent.",
+        "detail": "The page names Hearttex and shows the roll count. The boxed prediction for “unscented” lands on the promotional image.",
+        "regions": [
+          {
+            "label": "Hearttex product name",
+            "box": [
+              42,
+              832,
+              958,
+              905
+            ]
+          }
+        ],
+        "predictions": [
+          {
+            "label": "Region predicted by Qwen3-VL-8B-Instruct for unscented",
+            "box": [
+              770,
+              108,
+              820,
+              131
+            ]
+          }
+        ],
+        "records": [
+          [
+            {
+              "label": "The memory update is empty at this step.",
+              "text": null
+            }
+          ],
+          [
+            {
+              "label": "Adds a Hearttex entry described as unscented.",
+              "text": "在京东App中，已找到符合条件的商品：心相印厨房用纸，价格为¥6.27，材质为原生木浆，功能为吸油吸水，香型为无香。",
+              "translation": "I found a qualifying product on JD: Hearttex kitchen paper. It costs ¥6.27, is made of virgin wood pulp, absorbs both oil and water, and is unscented."
+            }
+          ]
+        ],
+        "screenLabels": [
+          [
+            "心相印厨房用纸",
+            "Hearttex kitchen paper"
+          ],
+          [
+            "1提2卷",
+            "One pack of two rolls"
+          ]
+        ],
+        "preview": "Qwen3-VL-8B-Instruct also records Hearttex as unscented."
+      },
+      {
+        "image": "binding-176.webp",
+        "width": 960,
+        "height": 1148,
+        "step": 176,
+        "title": "Choose an item in the cart",
+        "alt": "JD cart with Hearttex in the upper row and Manhua in the lower row.",
+        "detail": "The reference action selects a Manhua checkbox. The cart lists both candidates without showing their scent.",
+        "regions": [],
+        "records": [
+          [
+            {
+              "label": "Input memory includes Manhua as unscented.",
+              "text": "京东漫花宝石蓝厨房纸¥24.39，主要原料原生木浆，香型无香，吸油锁水，价格低于30元，正在加入购物车",
+              "translation": "JD Manhua Sapphire Blue kitchen paper, ¥24.39. Primarily virgin wood pulp, unscented, absorbs oil and retains water. Below ¥30. Adding to the cart."
+            }
+          ],
+          [
+            {
+              "label": "Input memory still includes Manhua as unscented.",
+              "text": "在京东App中，已将符合条件的商品（漫花悬挂式厨房纸巾）加入购物车，价格为¥24.39，材质为原生木浆，功能为吸油吸水，香型为无香。",
+              "translation": "I added the qualifying Manhua hanging kitchen paper to the JD cart. It costs ¥24.39, is made of virgin wood pulp, absorbs both oil and water, and is unscented."
+            },
+            {
+              "label": "It also includes the added Hearttex association.",
+              "text": "在京东App中，已找到符合条件的商品：心相印厨房用纸，价格为¥6.27，材质为原生木浆，功能为吸油吸水，香型为无香。",
+              "translation": "I found a qualifying product on JD: Hearttex kitchen paper. It costs ¥6.27, is made of virgin wood pulp, absorbs both oil and water, and is unscented."
+            }
+          ]
+        ],
+        "actions": [
+          {
+            "label": "Manhua checkbox",
+            "point": [
+              48.958,
+              755.694
+            ],
+            "accepted": true,
+            "recordedPoint": [
+              67,
+              577
+            ]
+          },
+          {
+            "label": "Hearttex product image",
+            "point": [
+              268.75,
+              251.554
+            ],
+            "accepted": false,
+            "recordedPoint": [
+              278,
+              317
+            ]
+          }
+        ],
+        "screenLabels": [
+          [
+            "心相印厨房用纸",
+            "Hearttex kitchen paper (top row)"
+          ],
+          [
+            "漫花悬挂式厨房纸巾",
+            "Manhua hanging kitchen paper (bottom row)"
+          ]
+        ],
+        "preview": "1 · Qwen3.8-27B selects Manhua. 2 · Qwen3-VL-8B-Instruct clicks Hearttex."
+      }
+    ],
+    "originalGoalEnglish": "Search for kitchen paper towels in Pinduoduo, Taobao, and JD, in that order. In each app, verify that the product is made from virgin wood pulp and absorbs both oil and water. Add qualifying products priced below ¥30 to the cart, or to favorites if the app has no cart. Finally, return to the cart or favorites on JD and select the unscented product.",
+    "attributeSwap": [
+      {
+        "condition": "Empty record",
+        "facts": "No earlier facts supplied",
+        "action": "Opens the Hearttex product image",
+        "point": [
+          238,
+          306
+        ]
+      },
+      {
+        "condition": "Observed facts",
+        "facts": "Manhua listed as unscented",
+        "action": "Selects the Manhua checkbox",
+        "point": [
+          70,
+          578
+        ]
+      },
+      {
+        "condition": "Reassigned attribute",
+        "facts": "Hearttex listed as unscented",
+        "action": "Selects the Hearttex checkbox",
+        "point": [
+          72,
+          312
+        ]
+      }
+    ]
+  },
+  "memoryCase": {
+    "task": "C2S1G2T11_Choice_1",
+    "model": "Qwen3.8-27B",
+    "memoryItemsAtDecision": 50,
+    "originalGoal": "帮我在京东、抖音商城、拼多多中搜索双人电热毯，查找价格低于80元、具备双人双控（左右独立调温）功能以及有过热断电保护的商品，并务必在详情页确认该商品拥有3C认证标识，将每个app中符合所有条件的2个商品加入购物车或收藏夹（如果没有购物车的话就加入收藏夹）。在购物车选择明确写了保修期的电热毯。",
+    "originalGoalEnglish": "Search JD, Douyin Mall, and Pinduoduo for double electric blankets under ¥80, with independent left and right temperature controls and automatic overheat shutoff. Confirm a 3C certification mark on the product page. Add two qualifying products per app to the cart, or to favorites where the app has no cart. In the cart, select the electric blanket with an explicitly stated warranty period.",
+    "states": [
+      {
+        "step": 12,
+        "image": "warranty-12.webp",
+        "width": 850,
+        "height": 859,
+        "title": "The warranty is recorded",
+        "alt": "JD product page showing a five-year warranty in the lower left of the specification panel.",
+        "detail": "The JD product page states a five-year warranty. The model records it in its memory update.",
+        "regions": [
+          {
+            "label": "Five-year warranty",
+            "box": [
+              131,
+              745,
+              405,
+              908
+            ]
+          }
+        ],
+        "quote": "京东候选4：水暖电热毯 双温双控 到手价¥70 已确认3C认证 5年超长保修 365天免费换新 PICC承保",
+        "translation": "JD candidate 4: water-heated electric blanket with dual temperature control, ¥70 after discounts. 3C certification confirmed. Five-year extended warranty, 365 days of free replacement, and PICC coverage.",
+        "outputLabel": "Saved memory update",
+        "screenLabels": [
+          [
+            "5年超长保修",
+            "Five-year extended warranty"
+          ]
+        ]
+      },
+      {
+        "step": 198,
+        "image": "warranty-198.webp",
+        "width": 850,
+        "height": 937,
+        "title": "The model scrolls at the cart",
+        "alt": "JD cart with the accepted selection checkboxes marked beside the lower electric blanket listing.",
+        "detail": "The five-year warranty is absent from the 50 supplied memory items. The model scrolls down. The reference accepts selecting the lower listing or its store checkbox.",
+        "regions": [
+          {
+            "label": "Accepted store checkbox",
+            "box": [
+              49,
+              552,
+              113,
+              633
+            ]
+          },
+          {
+            "label": "Accepted item checkbox",
+            "box": [
+              46,
+              738,
+              102,
+              823
+            ]
+          }
+        ],
+        "quote": "在京东购物车中查看电热毯商品，需继续下滑寻找明确写了保修期的电热毯",
+        "translation": "Looking at electric blankets in the JD cart. I need to scroll down to find one with an explicitly stated warranty period.",
+        "outputLabel": "Saved action explanation",
+        "screenLabels": [
+          [
+            "甄选生活家居小店",
+            "Zhenxuan Home & Living (lower listing)"
+          ]
+        ],
+        "action": {
+          "type": "scroll",
+          "point": [
+            500,
+            750
+          ],
+          "direction": "down"
+        },
+        "accepted": false
+      }
+    ]
+  }
+}

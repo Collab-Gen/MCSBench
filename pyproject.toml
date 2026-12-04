@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcs-bench"
+version = "0.1.0"
+description = "Evidence grounding and cross-page memory for Chinese mobile shopping GUI agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [
+    {name = "Li Tang"},
+    {name = "Minjie Hong"},
+    {name = "Ruofan Hu"},
+    {name = "Sashuai Zhou"},
+    {name = "Zhou Zhao"},
+]
+dependencies = ["Pillow>=9"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+gemini = ["google-genai>=1"]
+
+[project.scripts]
+mcs-validate = "mcs_bench.validator:main"
+mcs-eval = "mcs_bench.runner:main"
+mcs-rescore = "mcs_bench.rescore:main"
+mcs-subsets = "mcs_bench.subsets:main"
+
+[tool.setuptools]
+packages = ["mcs_bench"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

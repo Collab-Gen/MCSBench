@@ -1,0 +1,19 @@
+{
+  "metric_version": "metrics_v2",
+  "ATP_default": "macro",
+  "evidence": {
+    "loc_score_threshold": 0.5,
+    "large_bbox_reject_area_ratio": 0.5,
+    "large_bbox_penalty_area_ratio": 0.25,
+    "large_bbox_penalty_multiplier": 0.5,
+    "text_match_threshold": 0.78
+  },
+  "memory": {
+    "acquisition_grace_steps": 2,
+    "delay_buckets": {
+      "short": [1, 5],
+      "medium": [6, 15],
+      "long": [16, null]
+    }
+  }
+}

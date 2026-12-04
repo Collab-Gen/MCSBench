@@ -1,0 +1,379 @@
+{
+  "table5PartA": [
+    {
+      "policy": "No feedback",
+      "mar": 50.1,
+      "crr": 76.4,
+      "recAll": 38.3,
+      "comp": 12.7,
+      "compDelta": 0.0,
+      "routine": 48.4,
+      "routineDelta": 0.0,
+      "terminal": 0.0,
+      "all": 33.9,
+      "allDelta": 0.0
+    },
+    {
+      "policy": "FIFO",
+      "mar": 43.0,
+      "crr": 84.1,
+      "recAll": 36.1,
+      "comp": 14.1,
+      "compDelta": 1.4,
+      "routine": 40.2,
+      "routineDelta": -8.3,
+      "terminal": 0.0,
+      "all": 28.8,
+      "allDelta": -5.1
+    },
+    {
+      "policy": "Rolling summary",
+      "mar": 44.0,
+      "crr": 83.8,
+      "recAll": 36.9,
+      "comp": 15.5,
+      "compDelta": 2.8,
+      "routine": 42.5,
+      "routineDelta": -5.9,
+      "terminal": 0.0,
+      "all": 30.6,
+      "allDelta": -3.3
+    },
+    {
+      "policy": "Lexical retrieval",
+      "mar": 45.4,
+      "crr": 80.5,
+      "recAll": 36.5,
+      "comp": 14.1,
+      "compDelta": 1.4,
+      "routine": 42.1,
+      "routineDelta": -6.3,
+      "terminal": 1.6,
+      "all": 30.3,
+      "allDelta": -3.6
+    },
+    {
+      "policy": "Anchors (adapted)",
+      "mar": 20.6,
+      "crr": 82.0,
+      "recAll": 16.9,
+      "comp": 5.6,
+      "compDelta": -7.0,
+      "routine": 32.7,
+      "routineDelta": -15.7,
+      "terminal": 15.6,
+      "all": 24.9,
+      "allDelta": -9.0
+    }
+  ],
+  "table5PartB": [
+    {
+      "model": "Qwen3-VL-8B-Instruct",
+      "isSummary": false,
+      "comparative": [
+        9.9,
+        12.7,
+        12.7,
+        19.7
+      ],
+      "routine": [
+        48.4,
+        43.3,
+        46.5,
+        42.5
+      ],
+      "all": [
+        33.4,
+        30.6,
+        32.6,
+        31.4
+      ]
+    },
+    {
+      "model": "GUI-Owl-1.5-8B-Instruct",
+      "isSummary": false,
+      "comparative": [
+        2.8,
+        4.2,
+        4.2,
+        2.8
+      ],
+      "routine": [
+        10.2,
+        17.3,
+        18.9,
+        11.8
+      ],
+      "all": [
+        7.2,
+        12.3,
+        13.1,
+        8.2
+      ]
+    },
+    {
+      "model": "MAI-UI-8B",
+      "isSummary": false,
+      "comparative": [
+        8.5,
+        14.1,
+        21.1,
+        23.9
+      ],
+      "routine": [
+        37.8,
+        29.1,
+        35.0,
+        36.2
+      ],
+      "all": [
+        27.2,
+        22.6,
+        27.5,
+        29.3
+      ]
+    },
+    {
+      "model": "Qwen3-VL-32B-Instruct",
+      "isSummary": false,
+      "comparative": [
+        19.7,
+        8.5,
+        15.5,
+        18.3
+      ],
+      "routine": [
+        40.9,
+        37.0,
+        40.6,
+        42.1
+      ],
+      "all": [
+        32.6,
+        27.2,
+        31.1,
+        32.9
+      ]
+    },
+    {
+      "model": "Qwen3.8-27B",
+      "isSummary": false,
+      "comparative": [
+        21.1,
+        23.9,
+        32.4,
+        22.5
+      ],
+      "routine": [
+        39.8,
+        36.6,
+        41.3,
+        39.0
+      ],
+      "all": [
+        40.1,
+        39.1,
+        44.2,
+        41.9
+      ]
+    },
+    {
+      "model": "GUI-Owl-1.5-32B-Instruct",
+      "isSummary": false,
+      "comparative": [
+        9.9,
+        14.1,
+        12.7,
+        9.9
+      ],
+      "routine": [
+        43.7,
+        36.6,
+        36.6,
+        36.2
+      ],
+      "all": [
+        30.3,
+        26.5,
+        26.2,
+        25.4
+      ]
+    },
+    {
+      "model": "8B Mean (3 models)",
+      "isSummary": true,
+      "comparative": [
+        7.0,
+        10.3,
+        12.7,
+        15.5
+      ],
+      "routine": [
+        32.2,
+        29.9,
+        33.5,
+        30.2
+      ],
+      "all": [
+        22.6,
+        21.9,
+        24.4,
+        23.0
+      ]
+    },
+    {
+      "model": "27B–32B Mean (3 models)",
+      "isSummary": true,
+      "comparative": [
+        16.9,
+        15.5,
+        20.2,
+        16.9
+      ],
+      "routine": [
+        41.5,
+        36.7,
+        39.5,
+        39.1
+      ],
+      "all": [
+        34.4,
+        30.9,
+        33.8,
+        33.4
+      ]
+    },
+    {
+      "model": "All-Model Mean (6 models)",
+      "isSummary": true,
+      "comparative": [
+        12.0,
+        12.9,
+        16.4,
+        16.2
+      ],
+      "routine": [
+        36.8,
+        33.3,
+        36.5,
+        34.6
+      ],
+      "all": [
+        28.5,
+        26.4,
+        29.1,
+        28.2
+      ]
+    }
+  ],
+  "table7": [
+    {
+      "model": "Qwen3-VL-8B-Instruct",
+      "isSummary": false,
+      "choiceEmpty": 20.0,
+      "choiceSelf": 20.0,
+      "choiceFacts": 80.0,
+      "choiceSwapAlt": 86.7,
+      "ctrlEmpty": 6.7,
+      "ctrlSelf": 0.0,
+      "ctrlFacts": 20.0,
+      "cardOnly": 33.3
+    },
+    {
+      "model": "GUI-Owl-1.5-8B-Instruct",
+      "isSummary": false,
+      "choiceEmpty": 26.7,
+      "choiceSelf": 20.0,
+      "choiceFacts": 46.7,
+      "choiceSwapAlt": 80.0,
+      "ctrlEmpty": 13.3,
+      "ctrlSelf": 20.0,
+      "ctrlFacts": 20.0,
+      "cardOnly": 20.0
+    },
+    {
+      "model": "MAI-UI-8B",
+      "isSummary": false,
+      "choiceEmpty": 13.3,
+      "choiceSelf": 26.7,
+      "choiceFacts": 73.3,
+      "choiceSwapAlt": 60.0,
+      "ctrlEmpty": 13.3,
+      "ctrlSelf": 6.7,
+      "ctrlFacts": 53.3,
+      "cardOnly": 6.7
+    },
+    {
+      "model": "Qwen3-VL-32B-Instruct",
+      "isSummary": false,
+      "choiceEmpty": 20.0,
+      "choiceSelf": 53.3,
+      "choiceFacts": 60.0,
+      "choiceSwapAlt": 66.7,
+      "ctrlEmpty": 0.0,
+      "ctrlSelf": 13.3,
+      "ctrlFacts": 33.3,
+      "cardOnly": 0.0
+    },
+    {
+      "model": "Qwen3.8-27B",
+      "isSummary": false,
+      "choiceEmpty": 13.3,
+      "choiceSelf": 53.3,
+      "choiceFacts": 86.7,
+      "choiceSwapAlt": 73.3,
+      "ctrlEmpty": 20.0,
+      "ctrlSelf": 20.0,
+      "ctrlFacts": 46.7,
+      "cardOnly": 13.3
+    },
+    {
+      "model": "GUI-Owl-1.5-32B-Instruct",
+      "isSummary": false,
+      "choiceEmpty": 20.0,
+      "choiceSelf": 26.7,
+      "choiceFacts": 86.7,
+      "choiceSwapAlt": 80.0,
+      "ctrlEmpty": 6.7,
+      "ctrlSelf": 20.0,
+      "ctrlFacts": 26.7,
+      "cardOnly": 6.7
+    },
+    {
+      "model": "8B Mean (3 models)",
+      "isSummary": true,
+      "choiceEmpty": 20.0,
+      "choiceSelf": 22.2,
+      "choiceFacts": 66.7,
+      "choiceSwapAlt": 75.6,
+      "ctrlEmpty": 11.1,
+      "ctrlSelf": 8.9,
+      "ctrlFacts": 31.1,
+      "cardOnly": 20.0
+    },
+    {
+      "model": "27B–32B Mean (3 models)",
+      "isSummary": true,
+      "choiceEmpty": 17.8,
+      "choiceSelf": 44.4,
+      "choiceFacts": 77.8,
+      "choiceSwapAlt": 73.3,
+      "ctrlEmpty": 8.9,
+      "ctrlSelf": 17.8,
+      "ctrlFacts": 35.6,
+      "cardOnly": 6.7
+    },
+    {
+      "model": "All-Model Mean (6 models)",
+      "isSummary": true,
+      "choiceEmpty": 18.9,
+      "choiceSelf": 33.3,
+      "choiceFacts": 72.2,
+      "choiceSwapAlt": 74.4,
+      "ctrlEmpty": 10.0,
+      "ctrlSelf": 13.3,
+      "ctrlFacts": 33.3,
+      "cardOnly": 13.3
+    }
+  ]
+}

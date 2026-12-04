@@ -1,0 +1,229 @@
+{
+  "title": "Joint-output evaluation on 81 shopping tasks",
+  "unit": "percent",
+  "metrics": [
+    {
+      "key": "saa",
+      "label": "SAA",
+      "title": "Step-level Action Accuracy",
+      "description": "Share of the 8,661 steps with an accepted next action."
+    },
+    {
+      "key": "taa",
+      "label": "TAA",
+      "title": "Task-macro Action Accuracy",
+      "description": "Mean step-level action accuracy giving each of the 81 tasks equal weight."
+    },
+    {
+      "key": "lef",
+      "label": "LEF",
+      "title": "Localized Evidence F1",
+      "description": "F1 over one-to-one matches between predicted point-or-box evidence and annotated fact regions across states."
+    },
+    {
+      "key": "mar",
+      "label": "MAR",
+      "title": "Memory Acquisition Recall",
+      "description": "Share of 2,365 task-local facts acquired via localized evidence or an explicit memory write within the source window."
+    },
+    {
+      "key": "crr",
+      "label": "CRR",
+      "title": "Conditional Recurrence Rate",
+      "description": "Share of a model's acquired facts expressed again at a later step."
+    },
+    {
+      "key": "rec_all",
+      "label": "Rec./all",
+      "title": "Recurrence over all facts",
+      "description": "Share of all 2,365 task-local facts both acquired near first appearance and expressed again later."
+    }
+  ],
+  "models": [
+    {
+      "name": "Qwen3-VL-2B-Instruct",
+      "family": "Qwen3-VL",
+      "saa": 13.543470730862486,
+      "taa": 20.387536399568095,
+      "lef": 4.697986577181208,
+      "mar": 20.591966173361524,
+      "crr": 96.09856262833675,
+      "rec_all": 19.788583509513742
+    },
+    {
+      "name": "Qwen3-VL-4B-Instruct",
+      "family": "Qwen3-VL",
+      "saa": 17.145826117076552,
+      "taa": 24.843718777195775,
+      "lef": 22.936814001779886,
+      "mar": 32.854122621564485,
+      "crr": 88.41698841698842,
+      "rec_all": 29.04862579281184
+    },
+    {
+      "name": "Qwen3-VL-8B-Instruct",
+      "family": "Qwen3-VL",
+      "saa": 19.143285994688835,
+      "taa": 26.783189467930878,
+      "lef": 18.761133603238868,
+      "mar": 43.84778012684989,
+      "crr": 83.12439729990356,
+      "rec_all": 36.448202959830866
+    },
+    {
+      "name": "Qwen3-VL-32B-Instruct",
+      "family": "Qwen3-VL",
+      "saa": 34.64957857060386,
+      "taa": 38.0561591769701,
+      "lef": 17.677756033920417,
+      "mar": 46.088794926004226,
+      "crr": 89.72477064220183,
+      "rec_all": 41.35306553911205
+    },
+    {
+      "name": "Qwen3.8-27B",
+      "family": "Qwen3.8",
+      "saa": 34.672670592310354,
+      "taa": 40.09847177777093,
+      "lef": 24.917508249175082,
+      "mar": 72.21987315010571,
+      "crr": 84.19203747072599,
+      "rec_all": 60.80338266384778
+    },
+    {
+      "name": "InternVL3.5-8B",
+      "family": "InternVL",
+      "saa": 14.767347881307009,
+      "taa": 21.25210419325283,
+      "lef": 19.909779035094427,
+      "mar": 31.162790697674417,
+      "crr": 91.18046132971506,
+      "rec_all": 28.414376321353064
+    },
+    {
+      "name": "MAI-UI-2B",
+      "family": "MAI-UI",
+      "saa": 13.22018242697148,
+      "taa": 19.67251188157105,
+      "lef": 1.0248811508304008,
+      "mar": 19.74630021141649,
+      "crr": 96.57387580299786,
+      "rec_all": 19.069767441860463
+    },
+    {
+      "name": "MAI-UI-8B",
+      "family": "MAI-UI",
+      "saa": 19.639764461378594,
+      "taa": 25.87203871343601,
+      "lef": 9.228046892280469,
+      "mar": 33.192389006342495,
+      "crr": 90.19108280254777,
+      "rec_all": 29.936575052854124
+    },
+    {
+      "name": "GUI-Owl-1.5-2B-Instruct",
+      "family": "GUI-Owl",
+      "saa": 12.296501558711464,
+      "taa": 16.66311374437777,
+      "lef": 0.1430231518727094,
+      "mar": 15.771670190274842,
+      "crr": 93.2975871313673,
+      "rec_all": 14.714587737843551
+    },
+    {
+      "name": "GUI-Owl-1.5-4B-Instruct",
+      "family": "GUI-Owl",
+      "saa": 17.619212562059808,
+      "taa": 24.9686017095117,
+      "lef": 8.19078947368421,
+      "mar": 22.071881606765327,
+      "crr": 94.06130268199233,
+      "rec_all": 20.76109936575053
+    },
+    {
+      "name": "GUI-Owl-1.5-8B-Instruct",
+      "family": "GUI-Owl",
+      "saa": 18.161875072162566,
+      "taa": 25.86953151305611,
+      "lef": 19.71570359155522,
+      "mar": 32.64270613107822,
+      "crr": 89.11917098445596,
+      "rec_all": 29.09090909090909
+    },
+    {
+      "name": "GUI-Owl-1.5-32B-Instruct",
+      "family": "GUI-Owl",
+      "saa": 48.8742639418081,
+      "taa": 50.8838903132946,
+      "lef": 4.298838620211475,
+      "mar": 11.627906976744185,
+      "crr": 72.0,
+      "rec_all": 8.372093023255815
+    },
+    {
+      "name": "UI-TARS-1.5-7B",
+      "family": "UI-TARS",
+      "saa": 17.09964207366355,
+      "taa": 24.036740006466427,
+      "lef": 5.972180223767765,
+      "mar": 34.24947145877378,
+      "crr": 89.01234567901234,
+      "rec_all": 30.486257928118395
+    },
+    {
+      "name": "UI-Venus-2-9B",
+      "family": "UI-Venus",
+      "saa": 38.29811800023092,
+      "taa": 44.43163824898962,
+      "lef": 2.0314296665389038,
+      "mar": 5.623678646934461,
+      "crr": 92.4812030075188,
+      "rec_all": 5.200845665961945
+    }
+  ],
+  "nativeInterfaces": [
+    {
+      "name": "UI-TARS-1.5-7B (Native action)",
+      "saa": 20.11,
+      "taa": 27.6,
+      "deltaSaa": "+3.01"
+    },
+    {
+      "name": "GUI-Owl-1.5-32B-Instruct (Native)",
+      "saa": 53.61,
+      "taa": 46.63,
+      "deltaSaa": "+4.73"
+    },
+    {
+      "name": "GUI-Owl-1.5-32B-Instruct (Action format)",
+      "saa": 49.8,
+      "taa": 50.14,
+      "deltaSaa": "+0.92"
+    },
+    {
+      "name": "GELab-Zero-4B-preview",
+      "saa": 37.13,
+      "taa": 40.95,
+      "deltaSaa": "—"
+    },
+    {
+      "name": "AutoGLM-Phone-9B",
+      "saa": 18.12,
+      "taa": 21.56,
+      "deltaSaa": "—"
+    },
+    {
+      "name": "MemGUI-8B-SFT (ConAct off)",
+      "saa": 45.34,
+      "taa": 49.02,
+      "deltaSaa": "—"
+    },
+    {
+      "name": "MemGUI-8B-SFT (ConAct on)",
+      "saa": 21.56,
+      "taa": 28.69,
+      "deltaSaa": "—"
+    }
+  ],
+  "reference_version": "references_author_20261129_unified"
+}
